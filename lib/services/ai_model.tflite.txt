@@ -1,0 +1,2 @@
+# Placeholder for TensorFlow Lite model file
+# Replace with actual .tflite model for crop yield prediction

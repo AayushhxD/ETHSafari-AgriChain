@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782903089591",
+    "project_id": "agri-chain-9391b",
+    "storage_bucket": "agri-chain-9391b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782903089591:android:fb0256da8ed122b4837032",
+        "android_client_info": {
+          "package_name": "com.agri_chain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOMG6LMWMcNl3ItUb__zAX8dyZcvnxw9s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

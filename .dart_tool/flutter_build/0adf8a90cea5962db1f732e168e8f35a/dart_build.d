@@ -1,0 +1,1 @@
+ D:\\Project\\web3\\ETHSafari\\agri_chain\\.dart_tool\\flutter_build\\0adf8a90cea5962db1f732e168e8f35a\\dart_build_result.json: 
